@@ -13,7 +13,7 @@ Soy estudiante de octavo semestre de ingeniería de sistemas, realizo los énfas
 
 ***
 **Email** baron_carlos@javeriana.edu.co <br>
-**GitHub** [kokoloko4](https://github.com/lichobaron)
+**GitHub** [lichobaron](https://github.com/lichobaron)
 ***
 
 ### 2. Andrés Cocunubo
