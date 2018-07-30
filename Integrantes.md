@@ -12,7 +12,8 @@ Soy estudiante de octavo semestre de ingeniería de sistemas, realizo los énfas
 * Angular
 
 ***
-**Email** baron_carlos@javeriana.edu.co
+**Email** baron_carlos@javeriana.edu.co <br>
+**GitHub** [kokoloko4](https://github.com/lichobaron)
 ***
 
 ### 2. Andrés Cocunubo
