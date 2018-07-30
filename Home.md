@@ -1,1 +1,2 @@
-Welcome to the Homenet wiki!
+# Grupo CPMÓVIL
+## Proyecto HomeNet
