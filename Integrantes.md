@@ -1,6 +1,5 @@
 ## Integrantes
 ### 1. Carlos Barón
-![](https://drive.google.com/open?id=1AmB1yZyrITYcQ0uupYOefhDGJbgAFIh7)
 Soy estudiante de octavo semestre de ingeniería de sistemas, realizo los énfasis de construcción de software y computación gráfica. Mi tiempo libre lo dedico a los videojuegos. Tengo conocimientos en:
 * C/C++
 * Java
