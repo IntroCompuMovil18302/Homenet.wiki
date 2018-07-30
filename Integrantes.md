@@ -15,6 +15,12 @@ Soy estudiante de octavo semestre de ingeniería de sistemas, realizo los énfas
 **Email** baron_carlos@javeriana.edu.co
 ***
 
-### 2. Andrés Cocunubo (Líder)
+### 2. Andrés Cocunubo
+Soy estudiante de octavo semestre de ingeniería de sistemas, actualmente estoy realizando el énfasis de computación gráfica y construcción de software, soy un persona dada a aprender nuevas cosas, me gusta utilizar mi tiempo libre en realizar actividades de ocio como ver vídeos en plataformas como Youtube y jugar videojuegos. En aprendizaje consulto temas que causan curiosidad o busco maneras de mejorar mis habilidades.
+Poseo conocimientos en los siguiente lenguajes:
+* C/C++
+* Java
+* Python
+* OpenGL
 ### 3. Andrés Contreras
 ### 4. Santiago Salamanca
