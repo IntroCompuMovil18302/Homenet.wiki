@@ -26,7 +26,7 @@ Poseo conocimientos en los siguiente lenguajes:
 * OpenGL
 ***
 **Email** andres-coconubo@javeriana.edu.co
-**GitHub** ![](https://github.com/kokoloko4)
+**GitHub** ![](https://github.com/kokoloko4)kokoloko4
 ***
 ### 3. Andrés Contreras
 ### 4. Santiago Salamanca
