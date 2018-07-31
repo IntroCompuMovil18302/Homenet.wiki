@@ -31,6 +31,7 @@ Poseo conocimientos en los siguiente lenguajes:
 ***
 ### 3. Andrés Contreras
 ![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/Foto-AndresContreras.jpg)
+
 Soy estudiante de octavo semestre de ingeniería de sistemas, realizo énfasis en construcción de software. Soy una persona que busca aprender más cosas de forma independiente las cuales complementen mis conocimientos adquiridos en la universidad.
 Poseo conocimientos en:
 * C/C++
@@ -41,10 +42,12 @@ Poseo conocimientos en:
 * HTML5
 * ASP.NetCore
 * Angular
+
 ***
 **Email** andrescontreras@javeriana.edu.co <br>
 **GitHub** [andrescontreras](https://github.com/andrescontreras)
 ***
+
 ### 4. Santiago Salamanca
 Soy estudiante de octavo semestre de ingeniería de sistemas, estoy realizando el énfasis de construcción de software, de la cual ya cursé la asignatura Minería de Datos y actualmente estoy cursando Programación en la Web y Introducción Computación Móvil. Uso mi tiempo libre para jugar en el PS4 y para leer temas relacionados a la tecnologia.
 Actualmente poseo conocimientos en los siguientes lenguajes:
