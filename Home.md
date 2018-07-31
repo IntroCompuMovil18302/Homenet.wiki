@@ -7,8 +7,8 @@ Aplicación móvil que tiene como objetivo brindar a los usuarios un manera fác
 
 ### Acerca del proyecto
 
-* [HomeNet] url(https://github.com/IntroCompuMovil18302/Homenet/wiki/Entregables)
+* [HomeNet](https://github.com/IntroCompuMovil18302/Homenet/wiki/Entregables)
 
 ### Acerca del equipo de trabajo
 
-* [CPMóvil] url(https://github.com/IntroCompuMovil18302/Homenet/wiki/Integrantes)
+* [CPMóvil](https://github.com/IntroCompuMovil18302/Homenet/wiki/Integrantes)
