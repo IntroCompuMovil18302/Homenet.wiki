@@ -30,6 +30,7 @@ Poseo conocimientos en los siguiente lenguajes:
 **GitHub** [kokoloko4](https://github.com/kokoloko4)
 ***
 ### 3. Andrés Contreras
+![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/Foto-AndresContreras.jpg)
 Soy estudiante de octavo semestre de ingeniería de sistemas, realizo énfasis en construcción de software. Soy una persona que busca aprender más cosas de forma independiente las cuales complementen mis conocimientos adquiridos en la universidad.
 Poseo conocimientos en:
 * C/C++
