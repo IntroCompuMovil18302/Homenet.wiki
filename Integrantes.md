@@ -32,14 +32,14 @@ Poseo conocimientos en los siguiente lenguajes:
 ### 3. Andrés Contreras
 Soy estudiante de octavo semestre de ingeniería de sistemas, realizo énfasis en construcción de software. Soy una persona que busca aprender más cosas de forma independiente las cuales complementen mis conocimientos adquiridos en la universidad.
 Poseo conocimientos en:
-*C/C++
-*Java
-*SQL
-*Python
-*C#
-*HTML5
-*ASP.NetCore
-*Angular
+* C/C++
+* Java
+* SQL
+* Python
+* C#
+* HTML5
+* ASP.NetCore
+* Angular
 ***
 **Email** andrescontreras@javeriana.edu.co <br>
 **GitHub** [andrescontreras](https://github.com/andrescontreras)
