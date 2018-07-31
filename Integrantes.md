@@ -17,7 +17,7 @@ Soy estudiante de octavo semestre de ingeniería de sistemas, realizo los énfas
 ***
 
 ### 2. Andrés Cocunubo
-![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/foto-AndresCocunubo.jpg)
+![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/Foto-AndresCocunubo.jpg)
 
 Soy estudiante de octavo semestre de ingeniería de sistemas, actualmente estoy realizando el énfasis de computación gráfica y construcción de software, soy un persona dada a aprender nuevas cosas, me gusta utilizar mi tiempo libre en realizar actividades de ocio como ver vídeos en plataformas como Youtube y jugar videojuegos. En aprendizaje consulto temas que causan curiosidad o busco maneras de mejorar mis habilidades.
 Poseo conocimientos en los siguiente lenguajes:
