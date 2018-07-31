@@ -1,5 +1,10 @@
 ## Entregables
-### Propuestas adicionales
+
+### 1. Diagrama de Clases
+![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/Clases.png)
+### 2. Diagrama casos de uso
+![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/CasosdeUso.jpg)
+### 3. Propuestas adicionales
 ***
 * Contactos de guías turísticos
 Ofrecer al usuario la posibilidad de contactar tanto personas del común como expertos, que tengan conocimiento del lugar de hospedaje, para brindar una mejor experiencia turística al huésped.
@@ -12,7 +17,3 @@ El sistema de puntos se basa en que los usuarios huéspedes tengan la posibilida
 #### Diagrama de Casos de Uso
 ![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/CUPuntos.jpg)
 ***
-### 1. Diagrama de Clases
-![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/Clases.png)
-### 2. Diagrama casos de uso
-![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/CasosdeUso.jpg)
