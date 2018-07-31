@@ -33,8 +33,13 @@ Poseo conocimientos en los siguiente lenguajes:
 ### 4. Santiago Salamanca
 Soy estudiante de octavo semestre de ingeniería de sistemas, estoy realizando el énfasis de construcción de software, de la cual ya cursé la asignatura Minería de Datos y actualmente estoy cursando Programación en la Web y Introducción Computación Móvil. Uso mi tiempo libre para jugar en el PS4 y para leer temas relacionados a la tecnologia.
 Actualmente poseo conocimientos en los siguientes lenguajes:
-*C/C++
-*C#
-*Java
-*Python
-*SQL
+* C/C++
+* C#
+* Java
+* Python
+* SQL
+
+***
+**Email** s_salamanca@javeriana.edu.co <br>
+**GitHub** [ssalamanca](https://github.com/ssalamanca)
+***
