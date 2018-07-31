@@ -1,5 +1,3 @@
-## Entregables
-
 ### 1. Diagrama de Clases
 ![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/Clases.png)
 ### 2. Diagrama casos de uso
