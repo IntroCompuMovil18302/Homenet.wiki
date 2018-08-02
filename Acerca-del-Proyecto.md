@@ -1,5 +1,5 @@
 ### 1. Diagrama de Clases
-![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/Clases.png)
+![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/ClasesV4.png)
 ### 2. Diagrama casos de uso
 ![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/fotos/CasosdeUso.jpg)
 ### 3. Propuestas adicionales
