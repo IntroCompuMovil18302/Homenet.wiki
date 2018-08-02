@@ -13,3 +13,6 @@ El sistema de puntos se basa en que los usuarios huéspedes tengan la posibilida
 #### Diagrama de Casos de Uso
 ![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/Documentacion/CUPuntos.jpg)
 ***
+### 4. Presentación Propuestas adicionales
+
+[Propuestas](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/Documentacion/Propuestas.pptx)
