@@ -5,9 +5,9 @@ Somos un empresa dedicada a la construcción de software móvil.
 
 Aplicación móvil que tiene como objetivo brindar a los usuarios un manera fácil y sencilla de publicar y reservar alojamientos.
 
-### Acerca del proyecto
+### Entregables
 
-* [HomeNet](https://github.com/IntroCompuMovil18302/Homenet/wiki/Acerca-del-Proyecto)
+* [HomeNet](https://github.com/IntroCompuMovil18302/Homenet/wiki/Entregables)
 
 ### Acerca del equipo de trabajo
 
