@@ -16,3 +16,6 @@ El sistema de puntos se basa en que los usuarios huéspedes tengan la posibilida
 ### 4. Presentación Propuestas adicionales
 
 [Propuestas](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/Documentacion/Propuestas.pptx)
+
+### 5. Mockups
+[Mockups Folder](https://github.com/IntroCompuMovil18302/Homenet/tree/master/wiki/Mockups)
