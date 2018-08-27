@@ -1,7 +1,7 @@
 ### 1. Diagrama de Clases con Propuesta Guias
 ![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/Documentacion/ClasesGuias.png)
 ### 2. Diagrama casos de uso con Propuesta Guias
-![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/Documentacion/CasosUsoGuias.png)
+![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/Documentacion/CUGuias.png)
 ### 3. Propuestas adicionales
 ***
 ### Contactos de guías turísticos
