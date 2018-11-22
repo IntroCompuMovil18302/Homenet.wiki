@@ -22,4 +22,4 @@ El sistema de puntos se basa en que los usuarios huéspedes tengan la posibilida
 
 ### 6. Presentación Final
 
-https://docs.google.com/presentation/d/1ITONfzahiP8ZNULg5HybLQoQa5GqXC2a873HkiFUwZI/edit?usp=sharing
+[Presentación Final](https://docs.google.com/presentation/d/1ITONfzahiP8ZNULg5HybLQoQa5GqXC2a873HkiFUwZI/edit?usp=sharing)
