@@ -1,5 +1,5 @@
 ### 1. Diagrama de Clases con Propuesta Guias
-![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/Documentacion/ClasesV5.png)
+![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/Documentacion/ClasesV6.png)
 ### 2. Diagrama casos de uso con Propuesta Guias
 ![](https://github.com/IntroCompuMovil18302/Homenet/blob/master/wiki/Documentacion/CUGUIASVfinal.png)
 ### 3. Propuestas adicionales
